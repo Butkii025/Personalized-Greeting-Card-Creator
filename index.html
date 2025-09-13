@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Greeting Card Generator</h1>
+        
+        <div id="form-container" class="form-container">
+            <div class="form-group">
+                <label for="card-type">Card Type:</label>
+                <select id="card-type">
+                    <option value="birthday">Birthday</option>
+                    <option value="independence">Independence Day</option>
+                    <option value="party">Party</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Your Message:</label>
+                <textarea id="message" placeholder="Enter your heartfelt message here..."></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="image">Upload Image (optional):</label>
+                <input type="file" id="image" accept="image/*">
+            </div>
+            
+            <div class="form-group">
+                <label for="presented-by">Presented By (optional):</label>
+                <input type="text" id="presented-by" placeholder="Your name">
+            </div>
+            
+            <div class="button-group">
+                <button id="generate-btn">Generate Card</button>
+            </div>
+        </div>
+        
+        <div id="card-preview" class="card-preview hidden">
+            <div id="card" class="card">
+                <div id="card-content" class="card-content">
+                    <h2 id="card-header" class="card-header"></h2>
+                    <div id="card-image-container"></div>
+                    <p id="card-message" class="card-message"></p>
+                    <p id="card-footer" class="card-footer"></p>
+                    <div class="watermark">Butkii025</div>
+                </div>
+            </div>
+            
+            <div class="button-group">
+                <button id="download-btn">Download Card</button>
+                <button id="regenerate-btn">Regenerate</button>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+<footer>
+    <p style="text-align: center; margin-top: 20px;">&copy; 2025 Greeting Card Generator ~ Butkii025 </p>
+   
+</body>
+</html>
